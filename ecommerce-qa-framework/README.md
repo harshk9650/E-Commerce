@@ -210,9 +210,3 @@ Pipeline file: `.github/workflows/qa-pipeline.yml`
 
 ---
 
-## 👤 Author
-
-**[Your Name]**  
-QA Automation Engineer  
-📧 your.email@gmail.com  
-🔗 [LinkedIn](https://linkedin.com/in/your-profile) | [GitHub](https://github.com/your-username)
