@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="ECommerce QA Automation Suite" verbose="1" parallel="methods" thread-count="3">
+
+    <test name="Web UI Regression">
+        <groups>
+            <run>
+                <include name="regression"/>
+                <include name="smoke"/>
+            </run>
+        </groups>
+        <classes>
+            <class name="com.qaframework.web.LoginTest"/>
+            <class name="com.qaframework.web.ProductSearchTest"/>
+            <class name="com.qaframework.web.CartCheckoutTest"/>
+        </classes>
+    </test>
+
+    <test name="API Tests">
+        <classes>
+            <class name="com.qaframework.api.UserApiTest"/>
+            <class name="com.qaframework.api.ProductApiTest"/>
+            <class name="com.qaframework.api.AuthApiTest"/>
+        </classes>
+    </test>
+
+    <test name="Database Validation">
+        <classes>
+            <class name="com.qaframework.db.UserDbValidationTest"/>
+            <class name="com.qaframework.db.OrderDbValidationTest"/>
+        </classes>
+    </test>
+
+    <!-- Mobile tests require Appium server + device — run separately -->
+    <!--
+    <test name="Mobile Tests">
+        <classes>
+            <class name="com.qaframework.mobile.MobileLoginTest"/>
+            <class name="com.qaframework.mobile.MobileProductTest"/>
+        </classes>
+    </test>
+    -->
+
+</suite>
